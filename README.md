@@ -17,5 +17,5 @@ Busco oportunidades de **estágio, pesquisa ou projetos** na área de **Dados, E
 
 ## 📫 Contato
 - **GitHub:** [github.com/SamuelHenrique1711](https://github.com/SamuelHenrique1711)
-- **LinkedIn:** [linkedin.com/in/samuel-silva-540693337](https://www.linkedin.com/in/samuel-silva-540693337) *(opcional)*
+- **LinkedIn:** [linkedin.com/in/samuel-silva-540693337](https://www.linkedin.com/in/samuel-silva-540693337)
 - **E-mail:** samuelhenriquesilva1711@gmail.com
